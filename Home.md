@@ -1,4 +1,4 @@
-# <Introduction><p align="center"><img src="https://user-images.githubusercontent.com/23140477/191838812-6af352b5-f35f-4b86-a367-64d7279ce5bb.png"></p>
+# \<Introduction>
 
 Welcome to the P+Ex wiki. This page serves to introduce people to P+Ex and its many additions.
 
