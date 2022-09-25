@@ -11,6 +11,7 @@ Before adding new characters, take note of three things (regardless of if you de
 3.) P+ has been modified to no longer require the injection offsets for Dashing, Jab Attacks, and Aerial Attacks, meaning when modifying your moveset file, be sure to nop/remove the leftover Goto commands from PM. Failing to do so will likely result in glitches and/or crashing. If you’re porting over a vBrawl or Minus-based character, then you can skip this step entirely.
 
 Below, I’ll share a list of Sub Actions and the commands you need to either nop or remove (it’ll be highlighted with every screenshot).
+
 ![Dash](https://user-images.githubusercontent.com/23140477/192125134-d2efae3e-1310-4b20-ae62-d4a9f0702f66.png)  
 This one will appear strictly in the Dash (0xE) Sub Action.
 
