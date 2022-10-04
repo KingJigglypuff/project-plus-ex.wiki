@@ -15,7 +15,7 @@ These are for people either getting started with P+Ex, or checking in on updates
 [P+Ex Changelog (v1.1 -> v1.2)](https://docs.google.com/document/d/1HTFNUWk3sgNy9wBJSJahii1SBb00is7DY65P4vTTu1c/edit?usp=sharing)  
 [P+Ex Changelog (v1 -> v1.1)](https://docs.google.com/document/d/1awDPRK5r-JL8VLgFlVHH5hE9o3T21ErjkLgeLSX-qSc/edit?usp=sharing)  
 [Changes from P+ v2.28 to P+Ex v1](https://docs.google.com/document/d/1_RCXAitW6L4VRQacjjxfRpEfhfGvMfVcFQw34Ax1Ivc/edit?usp=sharing)  
-[P+Ex Guide](https://github.com/KingJigglypuff/project-plus-ex/wiki/P-Ex-Guide)  
+[P+Ex Guide](https://github.com/KingJigglypuff/project-plus-ex/wiki/Project-Plus-Ex-Guide)  
 [BrawlEx for P+Ex Guide](https://docs.google.com/document/d/1ZoL_qDcwUpUXg82cKaUp-6D_AcfpFctoW6GXFY74_0k/edit?usp=sharing)  
 [Internal ID References](https://docs.google.com/document/d/1mQaRwM4dh9g1owel6_ZFNSVwmllbO1pcC7IaYtmJBzM/edit?usp=sharing)  
 [Stream Tool (Original by Beto, Edited by KingJigglypuff)](https://drive.google.com/file/d/1zYjvADCWSBKLVnqUdnr_AidHeZ8f-Wwz/view?usp=sharing)
