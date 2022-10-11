@@ -1,5 +1,3 @@
-<a href="http://example.com/" target="_blank">Hello, world!</a>
-
 For those who stumble upon this page, this is a work in progress page to showcase Dark Samus' moves, alongside their Frame Data.
 
 # Ground Attacks  
