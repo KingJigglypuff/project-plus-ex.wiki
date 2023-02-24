@@ -5,7 +5,7 @@ Welcome to the P+Ex wiki. This page serves to introduce people to P+Ex and its m
 The primary purpose of P+Ex is merely to integrate the BrawlEx Engine (alongside the CSS Expansion addon) into P+. However, additional characters will be added for the purpose of showcasing the BrawlEx system, in addition to displaying the highest quality custom characters this community has to offer. The characters currently included are Ridley and Waluigi.
 
 [Releases](https://github.com/KingJigglypuff/project-plus-ex/releases)  
-[Latest Release (Last Updated on 9/8/2022)](https://github.com/KingJigglypuff/project-plus-ex/releases/tag/v1.25.1)
+[Latest Release (Last Updated on 1/1/2023)](https://github.com/KingJigglypuff/project-plus-ex/releases/tag/v1.26.1)
 
 _[Notice]: In its current state, P+Ex is likely too big to fit on a 2 GB SD card, meaning that even with Lite Music, P+Ex likely cannot be run hackless. It’s strongly recommended you grab yourself a higher capacity SD Card ([you can get a 32 GB SDHC off Amazon for about $9](https://www.amazon.com/dp/B0143RT8OY/ref=twister_B07WMB4XS4)) and homebrew your Wii. However, you’ll still need a 2 GB SD card for the process of installing homebrew. [Here’s a guide to help you get homebrew on your Wii](https://wii.guide/)._
 
