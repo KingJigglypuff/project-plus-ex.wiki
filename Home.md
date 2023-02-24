@@ -12,7 +12,7 @@ _[Notice]: In its current state, P+Ex is likely too big to fit on a 2 GB SD card
 # \<Changelogs>  
 These are the changelogs for every iteration of P+Ex.
 
-[v1.26.1](https://docs.google.com/document/d/1Redfgltb7E0sZjnVWl3fnPnKe3bwLyVS1vp6-MgUfn0/edit?usp=sharing)
+[v1.26.1](https://docs.google.com/document/d/1Redfgltb7E0sZjnVWl3fnPnKe3bwLyVS1vp6-MgUfn0/edit?usp=sharing)  
 [v1.26](https://docs.google.com/document/d/1HjGl1xR4JkmmQ2gVPL-NJSgp_lheuFsQF8LmnLvWGGc/edit?usp=sharing)  
 [v1.25.1](https://docs.google.com/document/d/1w_AKxxpCiCqeZg9bQZHCT5V8qvWCKNTNSLkfBj1HUaY/edit?usp=sharing)  
 [v1.25](https://docs.google.com/document/d/1n3GExbPnvH6ZqR2dRBrCyBgxP2cWPdjMavFjox0UQR8/edit?usp=sharing)  
