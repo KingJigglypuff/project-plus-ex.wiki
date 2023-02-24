@@ -21,7 +21,7 @@ Depending on how many Jabs your character has, this one will appear in the Attac
 ![Aerials](https://user-images.githubusercontent.com/23140477/192125220-49653fa7-509f-484c-894b-74477c589f9b.png)  
 This one command will appear in the AttackAirN (0x62), AttackAirF (0x63), AttackAirB (0x64), AttackAirHi (0x65), and AttackAirLw (0x66) Sub Actions.
 
-Additionally, if you’re using Action Overrides, be sure to update any commands and/or external Goto/Sub Routine Offsets (IE: ones that reference coding outside the character’s file) to use what P+ uses. You can look over the [PM Fighter.pac Dump](https://cdn.discordapp.com/attachments/637721724502278149/738172833745862781/PM_Fighter.pac_Extracted.txt), and compare it to the [P+ Fighter.pac Dump](https://cdn.discordapp.com/attachments/637721724502278149/798644169651388446/P_Fighter.pac_Extracted.txt) to know what to change.
+Additionally, if you’re using Action Overrides, be sure to update any commands and/or external Goto/Sub Routine Offsets (IE: ones that reference coding outside the character’s file) to use what P+ uses. You can look over the [PM Fighter.pac Dump](https://cdn.discordapp.com/attachments/637721724502278149/738172833745862781/PM_Fighter.pac_Extracted.txt), and compare it to the [P+Ex Fighter.pac Dump](https://cdn.discordapp.com/attachments/637721724502278149/1078431787786698853/P_Plus_Ex_Fighter.pac_Extracted.txt) to know what to change.
 
 Once you've gotten the bare essentials set up, you can continue onto this guide. However, if you decide to use the automatic installer method, you can skip most of these steps.
 
