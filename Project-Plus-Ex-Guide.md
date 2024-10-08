@@ -31,12 +31,7 @@ This section contains things which are mandatory for you to do. Failing to do an
 ## 1.) Edit the Code Menu  
 This is done to add a character entry into the Debug Character Switcher section. You can use [QuickLava’s Code Menu Tool](https://github.com/QuickLava/PowerPC-Assembly-Functions/releases) for automatic adding. Failing to do so will result in your character switching to Mario whenever the Code Menu is opened.
 
-## 2.) Give your Character a Kirby Hat  
-Edit KirbyHat.kbx (located in P+Ex/pf/BrawlEx) and ft_kirby.rel (located in P+Ex/pf/module) to set up the foundation for your character's Kirby Hat (make sure to enable a Kirby Hat in your FighterConfig file). Failing to do so will cause the game to crash if your character faces off against Kirby. Though note that the selection of working hats is limited, so expect bugs and/or crashing.
-
-If you want to automate the process, you can use [QuickLava’s KirbyHatManager](https://github.com/QuickLava/lavaKirbyHatManager/releases). If you want to do this manually instead, you can follow [DesiacX’s Quick Start Guide](https://docs.google.com/document/d/17B462eugiS45PcSsie1iIr8gDl-bQM-gjIT17TIfl6Q/edit).
-
-## 3.) Add a Replay Icon for your Character  
+## 2.) Add a Replay Icon for your Character  
 Edit Replay.brres (located in P+Ex/pf/menu/collection) to include a custom Replay icon for your character. You must also edit the associated PAT0 animation (MenReplayPreview2_TopN__0) to include your texture. Failing to do so will result in a blank texture in whichever replays your character is included in.
 
 # \<Section 2: Optional Modifications>
@@ -91,6 +86,12 @@ With this example, the CSS Hand will be scaled down to 0.420 if the number of ic
 
 ## 6.) Subspace Ex Setup  
 This a newly made advancement, but if you wish to add your character to Subspace, feel free to follow the [quick-start guide](https://docs.google.com/document/d/1bwzccf8lhwVu3ZAv8oLBXM3qSXODmbu1kqIv7obosto/edit?usp=sharing).
+
+## 7.) Kirby Hat Setup
+
+As of P+Ex v1.5, giving a character a Kirby hat is no longer mandatory.
+
+Though if you do want to give your character one, use [QuickLava’s KirbyHatManagerV2](https://github.com/QuickLava/lavaKirbyHatManagerV2) to add and manage Kirby hats. Though you must provide the needed files. Take note that the selection of working hats is limited, so expect bugs and/or crashing.
 
 # \<Section 3: Character-Specific Modifications>  
 This section contains required modifications if your clone is based on a specific character. This section will be split into sub-sections, based on the source character. Every code mentioned here will be located inside P+Ex/Source/ProjectM/CloneEngine.asm, and will come with the assumption no new clones have been added.
