@@ -40,34 +40,47 @@ This section serves to list those who worked on and tested P+Ex.
 -PhantomWings  
 -SammiHusky
 
-## \<Project+Ex Dev Team>  
--KingJigglypuff  
+## \<Project+Ex Project Leader>  
+-KingJigglypuff
+
+## \<Project+Ex Contributors>  
+P+Ex doesn't really have a dev team, just a collection of people I ask to help out.  
+-codes/TheGag96  
 -DesiacX  
 -DukeItOut  
 -Eon  
-
-## \<Project+Ex Testers>
--PyroPM  
--King Draco  
+-Kapedani (also a tester)  
+-Kirbeast  
+-MarioDox  
 -pikamaxi  
 -Sammi Husky  
--KorytheMaril  
--codes/TheGag96  
--Ripple  
--Motobug  
+-QuickLava (also a tester)  
+
+## \<Project+Ex Testers>
+-Ale64  
 -Cahalan  
--ZaTaisho  
--QuickLava  
--FWCrash  
--tyleo  
--PussPuss  
--Tatsuya  
--SSKB  
+-CurtDog420  
 -extreme  
+-FWCrash  
+-GoldenNickXT  
 -Happymilla  
--JerryIsUnavailable (also made the [Project M Cosmetics Generator](https://github.com/gerarreal/Project-M-Cosmetics-Generator) tool, which has been used for a few occasions in P+Ex)  
+-ilikepizza107  
+-Jerry (also made the [Project M Cosmetics Generator](https://github.com/gerarreal/Project-M-Cosmetics-Generator) tool, which has been used for a few occasions in P+Ex)  
+-King Draco  
+-KorytheMaril  
+-lank  
 -MaBoyBrad  
--Shadowic
+-Motobug  
+-Nezha  
+-Pyro  
+-PussPuss  
+-Ripple  
+-Shadowic  
+-Squidgy  
+-SSK  
+-Szion  
+-Tatsuya  
+-ZaTaisho  
 
 # \<Characters + Skins + Portraits>  
 This section serves as credits for those who worked on the new additions to P+Ex.
