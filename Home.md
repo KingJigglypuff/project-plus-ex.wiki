@@ -2,16 +2,18 @@
 
 Welcome to the P+Ex wiki. This page serves to introduce people to P+Ex and its many additions.
 
-The primary purpose of P+Ex is merely to integrate the BrawlEx Engine (alongside the CSS Expansion addon) into P+. However, additional characters will be added for the purpose of showcasing the BrawlEx system, in addition to displaying the highest quality custom characters this community has to offer. The characters currently included are Ridley and Waluigi.
+The primary purpose of P+Ex is merely to integrate the BrawlEx Engine (alongside the CSS Expansion addon) into P+. However, additional characters will be added for the purpose of showcasing the BrawlEx system, in addition to displaying the highest quality custom characters this community has to offer. The characters currently included are Ridley, Waluigi, Sceptile, and alternate versions of the Fighting Alloy Team.
 
 [Releases](https://github.com/KingJigglypuff/project-plus-ex/releases)  
-[Latest Release (Last Updated on 1/1/2023)](https://github.com/KingJigglypuff/project-plus-ex/releases/tag/v1.26.1)
+[Latest Release (Last Updated on 10/26/2024)](https://github.com/KingJigglypuff/project-plus-ex/releases/tag/v1.5.1)
 
 _[Notice]: In its current state, P+Ex is likely too big to fit on a 2 GB SD card, meaning that even with Lite Music, P+Ex likely cannot be run hackless. It’s strongly recommended you grab yourself a higher capacity SD Card ([you can get a 32 GB SDHC off Amazon for about $9](https://www.amazon.com/dp/B0143RT8OY/ref=twister_B07WMB4XS4)) and homebrew your Wii. However, you’ll still need a 2 GB SD card for the process of installing homebrew. [Here’s a guide to help you get homebrew on your Wii](https://wii.guide/)._
 
 # \<Changelogs>  
 These are the changelogs for every iteration of P+Ex.
 
+[v1.5.1](https://docs.google.com/document/d/19fd_Mmo-5N-wB_lEoWPFu1_NP_D4F0cOKYC2oVNlOu8/edit?usp=sharing)  
+[v1.5](https://docs.google.com/document/d/1hN6egx2BITkmO2hxvHQACNrKp8Fl4JL87DktJt7V-YA/edit?usp=sharing)  
 [v1.26.1](https://docs.google.com/document/d/1Redfgltb7E0sZjnVWl3fnPnKe3bwLyVS1vp6-MgUfn0/edit?usp=sharing)  
 [v1.26](https://docs.google.com/document/d/1HjGl1xR4JkmmQ2gVPL-NJSgp_lheuFsQF8LmnLvWGGc/edit?usp=sharing)  
 [v1.25.1](https://docs.google.com/document/d/1w_AKxxpCiCqeZg9bQZHCT5V8qvWCKNTNSLkfBj1HUaY/edit?usp=sharing)  
@@ -77,7 +79,8 @@ This section serves as credits for those who worked on the new additions to P+Ex
 
 ### \<Updates>  
 [Ridley Changelog v1](https://docs.google.com/document/d/1u01haxzBf0K7ah0CA2bdd5AzZMTjLX-6NSMS-zaQ_cQ/edit?usp=sharing)  
-[Ridley Changelog v1.2](https://docs.google.com/document/d/1JXx0hUzZmXRCzVc79g5Gti5lqvvE1nf176gu9vLLwCg/edit?usp=sharing)
+[Ridley Changelog v1.2](https://docs.google.com/document/d/1JXx0hUzZmXRCzVc79g5Gti5lqvvE1nf176gu9vLLwCg/edit?usp=sharing)  
+[Ridley Changelog v1.5](https://docs.google.com/document/d/1_1keQHhqFHNljuD_GBZP0Yb9GWDldN27NWwVSxPr7WA/edit?usp=sharing)
 
 ### \<Costumes>  
 Pose by BaganSmashBros, model polish by tyleto, rendered by tryptech, Mach7, tyleto and KingJigglypuff  
@@ -140,3 +143,30 @@ Pose, model polish, and renders by Mach7
 <img src=https://user-images.githubusercontent.com/23140477/191834385-01ad5802-fa4c-4796-afe4-bd08d2ab0c53.png height=32 width=32> Brown Strikers by MKHT, Mach7, and Dapperman  
 AltR - Assist Trophy Waluigi by KingJigglypuff  
 AltZ - Brawl in the Family Waluigi by MKHT
+
+## ![Sceptile](https://github.com/user-attachments/assets/798daf37-ed16-412b-b1ae-6d5853aad546)
+
+
+### \<General>  
+[Sceptile Credits](https://docs.google.com/document/d/1YK_gjA9iwin7wm3id73UZFfC294i-anPDKL77J8yCiw/edit?usp=sharing)
+
+### \<Costumes>  
+Pose by KingJigglypuff, model polish and renders by Cahalan  
+<img src=https://github.com/user-attachments/assets/b92d7c6f-57f2-447d-ba5b-a98bcfdd27e2 height=32 width=32> Default by StarWaffle, Moblin, KingDraco, Xenthos, and Cahalan  
+<img src=https://github.com/user-attachments/assets/fcc9aa5e-9e63-48a9-92af-2e6227534463 height=32 width=32> Red by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/4162b3ef-bdbe-4d82-8628-f2bb8c47d642 height=32 width=32> Blue by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/2ba7a19f-c362-4a74-9e76-ccc977633078 height=32 width=32> Pokken P2 by Cahalan  
+<img src=https://github.com/user-attachments/assets/36ef7bec-beb1-415e-81b1-8adbe6f0f1e4 height=32 width=32> Brown by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/d6d5c4b4-59d6-4f59-b72a-9bd0cbc4658c height=32 width=32> White by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/91d7fe87-4c23-4244-944d-3f47e395743c height=32 width=32> Black by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/c85ee85f-97f4-4153-ab9b-cd094e90e1cc height=32 width=32> Purple by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/ac34aaa9-da06-4212-a0f0-103a294573e6 height=32 width=32> Yellow by MKHT and Cahalan  
+<img src=https://github.com/user-attachments/assets/36b6cc72-2e1f-43de-8cfc-b0ac1054669b height=32 width=32> Shiny by Cahalan  
+<img src=https://github.com/user-attachments/assets/c31c16ae-9a1d-4079-af58-148641ba88ce height=32 width=32> Orange by Cahalan  
+<img src=https://github.com/user-attachments/assets/f31b8ee7-c6f7-4793-9720-6e34c058964e height=32 width=32> Pink by Cahalan  
+<img src=https://github.com/user-attachments/assets/001d78ee-4e3b-404e-a35d-7cafdc8e4b1e height=32 width=32> Sandstone by Ale64 and Cahalan  
+<img src=https://github.com/user-attachments/assets/3019e4cf-6d9a-4384-b644-76059167689f height=32 width=32> Toxic by Cahalan  
+<img src=https://github.com/user-attachments/assets/821ff325-ecc3-4008-8c78-69b0aaa79059 height=32 width=32> Steel by Cahalan  
+<img src=https://github.com/user-attachments/assets/4bfb5218-6107-423f-9060-82777c43c35d height=32 width=32> Manga by Cahalan  
+AltR - N/A, Sceptile currently lacks an R-Alt.  
+AltZ - N/A, Sceptile currently lacks a Z-Alt.
